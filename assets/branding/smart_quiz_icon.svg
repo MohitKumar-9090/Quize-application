@@ -1,0 +1,24 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="0.56" stop-color="#6D28D9"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="shadow" x="178" y="218" width="668" height="628" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="40" stdDeviation="42" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="246" y="286" width="532" height="444" rx="72" fill="white" fill-opacity="0.95"/>
+    <path d="M294 494C382 440 470 440 512 490V704C454 650 366 642 294 682V494Z" fill="#DBEAFE"/>
+    <path d="M730 494C642 440 554 440 512 490V704C570 650 658 642 730 682V494Z" fill="#EDE9FE"/>
+    <path d="M512 280L222 426L512 572L802 426L512 280Z" fill="#2563EB"/>
+    <path d="M332 506V620L512 710L692 620V506L512 596L332 506Z" fill="#1D4ED8"/>
+    <path d="M756 434V602" stroke="#FBBF24" stroke-width="42" stroke-linecap="round"/>
+    <circle cx="756" cy="660" r="34" fill="#FBBF24"/>
+    <path d="M512 612C512 548 606 552 606 476C606 414 556 374 510 374C454 374 412 410 398 462" stroke="#6D28D9" stroke-width="48" stroke-linecap="round"/>
+    <circle cx="512" cy="660" r="28" fill="#6D28D9"/>
+  </g>
+</svg>
